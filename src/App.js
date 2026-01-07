@@ -103,12 +103,8 @@ function Accordion({ data }) {
 function AccordionItem({ num, title, text, curOpen, onOpen }) {
   
   const isOpen = curOpen === num;
-  console.log("2, isOpen", isOpen)
-  debugger
 
   function toggleIsOpen() {
-    console.log('1. isOPen', isOpen);
-    debugger
     onOpen(isOpen ? null : num );
   }
 
