@@ -1,4 +1,3 @@
-import logo from './logo.svg';
 import { useState } from 'react';
 import './App.css';
 
@@ -94,18 +93,16 @@ function Accordion({ data }) {
   return (
     <div className='accordion'>
       {data.map((el, i) => <AccordionItem curOpen={curOpen} onOpen={setCurOpen} title={el.title} text={el.text} num={i} key={el.title} />)}
-
-
     </div>
   );
 }
 
 function AccordionItem({ num, title, text, curOpen, onOpen }) {
-  
+
   const isOpen = curOpen === num;
 
   function toggleIsOpen() {
-    onOpen(isOpen ? null : num );
+    onOpen(isOpen ? null : num);
   }
 
 
@@ -118,10 +115,7 @@ function AccordionItem({ num, title, text, curOpen, onOpen }) {
         <p className='text'>{title}</p>
         <p className='icon'>{isOpen ? "-" : "+"}</p>
       </div>
-
       {isOpen && <div className='content-box'>{text}</div>}
-
-
     </div>
   )
 }
